@@ -1,0 +1,16 @@
+{
+  "name": "avengers_testing",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "saludo": "echo \"ololololo\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "jest": "^30.5.2"
+  }
+}
