@@ -1,4 +1,4 @@
-const {registrarMisiones} = require('../../../src/matchers/toBeStrictEqual/registrarMisiones');
+const {registrarMisiones} = require('../../../../src/matchers/01_igualdad/toBeStrictEqual/registrarMisiones');
 describe(`Registrar misiones`, () => {
     test(`Registrar una misión con nombre, dificultad y descripción`, () => {
         const nombre = 'Misión 1';

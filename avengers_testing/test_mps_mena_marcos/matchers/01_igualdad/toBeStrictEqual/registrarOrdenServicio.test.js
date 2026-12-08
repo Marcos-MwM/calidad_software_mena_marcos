@@ -1,4 +1,4 @@
-const { registrarOrdenServicio } = require('../../../src_mps_mena_marcos/matchers/toBeStrictEqual/registrarOrdenServicio');
+const { registrarOrdenServicio } = require('../../../../src_mps_mena_marcos/matchers/01_igualdad/toBeStrictEqual/registrarOrdenServicio');
 
 describe('Registro de ordenes de servicio', () => {
     test('registrar una orden con numero, prioridad y descripcion', () => {

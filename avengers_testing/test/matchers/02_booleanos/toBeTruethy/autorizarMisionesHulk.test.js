@@ -1,4 +1,4 @@
-const {autorizarMisionesHulk} = require('../../../src/matchers/toBeTruethy/autorizarMisionesHulk');
+const {autorizarMisionesHulk} = require('../../../../src/matchers/02_booleanos/toBeTruethy/autorizarMisionesHulk');
 describe(`Autorizar misiones de Hulk`, () => {
     test(`Autorizar misión de rescate`, () => {
         const mision = 'rescate';

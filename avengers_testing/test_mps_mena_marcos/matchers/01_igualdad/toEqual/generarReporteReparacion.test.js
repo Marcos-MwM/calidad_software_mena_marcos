@@ -1,4 +1,4 @@
-const { generarReporteReparacion } = require('../../../src_mps_mena_marcos/matchers/toEqual/generarReporteReparacion');
+const { generarReporteReparacion } = require('../../../../src_mps_mena_marcos/matchers/01_igualdad/toEqual/generarReporteReparacion');
 
 describe('Reporte de reparacion', () => {
     test('calcular la cobertura y el costo a cargo del cliente', () => {

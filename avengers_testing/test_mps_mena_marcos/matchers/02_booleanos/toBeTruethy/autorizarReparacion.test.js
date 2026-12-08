@@ -1,4 +1,4 @@
-const { autorizarReparacion } = require('../../../src_mps_mena_marcos/matchers/toBeTruethy/autorizarReparacion');
+const { autorizarReparacion } = require('../../../../src_mps_mena_marcos/matchers/02_booleanos/toBeTruethy/autorizarReparacion');
 
 describe('Autorizacion de reparaciones', () => {
     test('autorizar una reparacion con presupuesto y sin fallas criticas', () => {

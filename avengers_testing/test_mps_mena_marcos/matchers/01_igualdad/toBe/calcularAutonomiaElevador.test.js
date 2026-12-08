@@ -1,4 +1,4 @@
-const { calcularAutonomiaElevador } = require('../../../src_mps_mena_marcos/matchers/toBe/calcularAutonomiaElevador');
+const { calcularAutonomiaElevador } = require('../../../../src_mps_mena_marcos/matchers/01_igualdad/toBe/calcularAutonomiaElevador');
 
 describe('Autonomia del elevador del taller', () => {
     test('calcular horas de operacion disponibles', () => {

@@ -1,4 +1,4 @@
-const {calcularAutonomiavuelos} = require('../../../src/matchers/toBe/calcularAutonomiavuelos');
+const {calcularAutonomiavuelos} = require('../../../../src/matchers/01_igualdad/toBe/calcularAutonomiavuelos');
 describe(`Autonomia de vuelo de ironman`, () => {
     test(`calcular los minutos de autonomia`, () => {
         const energia = 100;
