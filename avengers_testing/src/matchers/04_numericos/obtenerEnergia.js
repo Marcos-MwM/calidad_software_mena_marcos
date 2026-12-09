@@ -1,23 +1,21 @@
-function calcularPoderMjolnir(energia, cantidadDeRayos, hayTormenta
-) {
+function calcularPoderMjolnir(energia, cantidadDeRayos, hayTormenta) {
     let poder= energia + cantidadDeRayos * 1.23;
     if (hayTormenta) {
         poder *= 1.5;
     }
     return poder;
 }
-module.exports = { calcularPoderMjolnir };
 
-function calcularProducionEnergia(energia, cantidadDeRayos, hayTormenta) {
-    let poder= energia + cantidadDeRayos * 1.23;
-    if (hayTormenta) {
-        poder *= 1.5;
-    }
-    return poder;
+function calcularProductoEnergia(energia, cantidadDeRayos) {
+    return energia * cantidadDeRayos;
 }
-module.exports = { calcularProducionEnergia };
 
 function procesarLecturaEnergia(lectura) {
-    return number(lectura);
+    return Number(lectura);
 }
-module.exports = { procesarLecturaEnergia };
+
+module.exports = {
+    calcularPoderMjolnir,
+    calcularProductoEnergia,
+    procesarLecturaEnergia
+};

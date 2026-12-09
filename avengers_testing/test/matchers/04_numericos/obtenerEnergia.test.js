@@ -1,4 +1,4 @@
-const calcularPoderMjolnir = require('../../src/matchers/04_numericos/obtenerEnergia').calcularPoderMjolnir;
+const calcularPoderMjolnir = require('../../../src/matchers/04_numericos/obtenerEnergia').calcularPoderMjolnir;
 describe(`Prueba de poder de Mjolnir`, () => {
     test(`Prueba mayor que`, () => {
         const resultado = calcularPoderMjolnir(100, 4, true);
@@ -11,7 +11,7 @@ describe(`Prueba de poder de Mjolnir`, () => {
         expect(resultado).toBeLessThanOrEqual(200);
     });
 });
-const calcularProductoEnergia = require('../../src/matchers/04_numericos/obtenerEnergia').calcularProductoEnergia;
+const calcularProductoEnergia = require('../../../src/matchers/04_numericos/obtenerEnergia').calcularProductoEnergia;
 describe(`Prueba de producto de energia`, () => {
     test(`cerca de un valor`, () => {
         const resultado = calcularProductoEnergia(10, 5);
@@ -19,7 +19,7 @@ describe(`Prueba de producto de energia`, () => {
     });
 });
 
-const procesarLecturaEnergia = require('../../src/matchers/04_numericos/obtenerEnergia').procesarLecturaEnergia;
+const procesarLecturaEnergia = require('../../../src/matchers/04_numericos/obtenerEnergia').procesarLecturaEnergia;
 describe(`Prueba de lectura de energia`, () => {
     test(`lectura de energia`, () => {
         const resultado = procesarLecturaEnergia("20.5");
