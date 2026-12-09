@@ -18,3 +18,15 @@ describe(`Prueba de producto de energia`, () => {
         expect(resultado).toBeCloseTo(50, 0);
     });
 });
+
+const procesarLecturaEnergia = require('../../src/matchers/04_numericos/obtenerEnergia').procesarLecturaEnergia;
+describe(`Prueba de lectura de energia`, () => {
+    test(`lectura de energia`, () => {
+        const resultado = procesarLecturaEnergia("20.5");
+        expect(resultado).toBe(20.5);
+    })
+    test(`Recibir nan`, () => {
+        const resultado = procesarLecturaEnergia("abc");
+        expect(resultado).toBeNaN();
+    })
+});
